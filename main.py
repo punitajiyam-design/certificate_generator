@@ -51,7 +51,7 @@ class App(tk.Tk):
                  bg=LIGHT, fg=NAVY).grid(row=0, column=0, sticky="w", pady=(0, 6))
 
         self.file_var = tk.StringVar(value="No file selected")
-        file_label = tk.Label(body, textvariable=self.file_var,
+        file_label = tk.Label(body, textvariable=self.file_var,S
                               font=("Arial", 10), bg=WHITE, fg="#444",
                               relief="sunken", width=46, anchor="w", padx=6)
         file_label.grid(row=1, column=0, sticky="ew", padx=(0, 8))
